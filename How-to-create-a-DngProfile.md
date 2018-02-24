@@ -1,15 +1,15 @@
 First you have to take a .bayer File.  
-<img src="/images/bayer_capture.png" width="500" height="280">
+<img src="https://github.com/KillerInk/FreeDcam/wiki/images/bayer_capture.png" width="500" height="280">
 
 It contains the "RAW" data seen by the sensor.  
 **Note:** You can't open that file with any App, because the "Reader" don't know how to read it.  
 ***
 
 Next you close FreeDcam and open the Viewer and go to the Folder where the .bayer is stored.  
-<img src="../images/viewer_RawToDng.png" width="280" height="500">  
+<img src="https://github.com/KillerInk/FreeDcam/wiki/images/viewer_RawToDng.png" width="280" height="500">  
 Click on the 3 dots and select RawToDng. Select the .bayer File.  
 ***
-<img src="/images/rawtodng_view.png" width="280" height="500">  
+<img src="https://github.com/KillerInk/FreeDcam/wiki/images/rawtodng_view.png" width="280" height="500">  
 
 1. **Custom Row size** should be **0**, its only needed when rawdata contains a padding.  
 ***
